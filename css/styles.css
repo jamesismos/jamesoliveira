@@ -538,6 +538,65 @@ nav ul li a.active::after {
   flex-grow: 1;
 }
 
+/* Certifications Section */
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.certification-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.dark-mode .certification-card {
+  background-color: var(--dark-bg);
+}
+
+.certification-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(52, 152, 219, 0.2);
+}
+
+.cert-image {
+  margin-bottom: 1.5rem;
+}
+
+.cert-badge {
+  max-width: 200px;
+  height: auto;
+  border-radius: var(--border-radius);
+}
+
+.cert-content h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.cert-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 0.5rem;
+}
+
+.cert-issuer {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.9;
+}
+
 /* Skills Section */
 .skills-container {
   display: grid;
@@ -822,7 +881,8 @@ footer .container {
   }
 
   .education-grid,
-  .projects-grid {
+  .projects-grid,
+  .certifications-grid {
     grid-template-columns: 1fr;
   }
 
