@@ -7,106 +7,103 @@
   <meta name="author" content="James Oliveira">
   <title>James Oliveira | Tecnologia, suporte e projetos</title>
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
-<header>
-  <div class="container">
-    <h1>James Oliveira</h1>
-    <p class="title">Tecnologia da Informação · Suporte técnico · Projetos digitais</p>
-    <p class="location"><i class="fas fa-map-marker-alt"></i> Guanhães, Minas Gerais, Brasil</p>
-    <div class="theme-switch"><input type="checkbox" id="theme-toggle"><label for="theme-toggle" class="slider"></label></div>
-    <p><a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener">@jamesoliveiramg</a></p>
-  </div>
-</header>
-<nav><div class="container"><ul>
-  <li><a href="#sobre">Sobre</a></li><li><a href="#experiencia">Experiência</a></li><li><a href="#formacao">Formação</a></li><li><a href="#habilidades">Competências</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contato">Contato</a></li>
-</ul></div></nav>
+<header class="topo"><div class="container">
+  <a class="marca" href="#inicio">James Oliveira</a>
+  <nav aria-label="Seções"><ul>
+    <li><a href="#projetos">Projetos</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#experiencia">Experiência</a></li><li><a href="#formacao">Formação</a></li><li><a href="#habilidades">Competências</a></li><li><a href="#contato">Contato</a></li>
+  </ul></nav>
+  <div class="theme-switch"><input type="checkbox" id="theme-toggle" aria-label="Modo escuro"><label for="theme-toggle" class="slider"></label></div>
+</div></header>
 <main>
-<section id="inicio" class="hero"><div class="container"><div class="hero-content">
-  <div class="hero-text">
-    <h2>Olá, sou James.</h2>
-    <p>Profissional com experiência em suporte técnico, tecnologia da informação e rotinas administrativas. Trabalho com atendimento a usuários, diagnóstico de problemas, sistemas Windows e Linux, organização de processos e desenvolvimento de projetos digitais próprios.</p>
-    <div class="cta-buttons"><a href="#contato" class="btn primary">Entre em contato</a><a href="curriculo.html" class="btn secondary">Ver currículo</a></div>
+<section id="inicio" class="hero"><div class="container">
+  <img src="img/eu.webp" alt="James Oliveira" class="foto" width="220" height="220">
+  <div>
+    <h1>James Oliveira</h1>
+    <p class="cargo">Suporte técnico, processos administrativos e projetos digitais</p>
+    <p>Cuido de computadores, organizo processos e crio aplicativos próprios. Guanhães, Minas Gerais.</p>
+    <div class="botoes"><a href="curriculo" class="btn primary">Ver currículo</a><a href="https://wa.me/5533988377981" target="_blank" rel="noopener" class="btn">WhatsApp</a></div>
   </div>
-  <div class="hero-image"><div class="profile-placeholder"><img src="img/eu.webp" alt="James Oliveira" class="profile-img"></div></div>
-</div></div></section>
+</div></section>
 
+<section id="projetos" class="section"><div class="container">
+  <h2 class="section-title">Projetos</h2>
+  <h3 class="grupo">Aplicativos gratuitos</h3>
+  <div class="projects-grid">
+    <article class="project-card"><h4>Respira</h4><p>Ajuda quem quer parar de fumar, com diário de gatilhos e apoio na hora da vontade.</p><p class="tec">Next.js, TypeScript, Tailwind CSS</p><a class="abrir" href="https://respirabr.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Respira">Abrir</a></article>
+    <article class="project-card"><h4>Vereda</h4><p>Organiza os estudos para o vestibular.</p><p class="tec">Aplicação web</p><a class="abrir" href="https://appvereda.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Vereda">Abrir</a></article>
+    <article class="project-card"><h4>TimerBJJ</h4><p>Timer e placar de Jiu-Jitsu para qualquer academia, em cinco idiomas.</p><p class="tec">React, TypeScript, Vite</p><a class="abrir" href="https://timerbjj.vercel.app" target="_blank" rel="noopener" aria-label="Abrir TimerBJJ">Abrir</a></article>
+  </div>
+  <h3 class="grupo">Feitos sob medida</h3>
+  <div class="projects-grid">
+    <article class="project-card"><h4>ColiseuAX Timer</h4><p>Timer e placar de Jiu-Jitsu de uma academia, para TV, celular e computador.</p><p class="tec">React, TypeScript, Android TV</p><a class="abrir" href="https://coliseuax.vercel.app" target="_blank" rel="noopener" aria-label="Abrir ColiseuAX Timer">Abrir</a></article>
+    <article class="project-card"><h4>Ponto Fácill</h4><p>Controle de ponto que funciona sem internet, com relatórios.</p><p class="tec">Electron, Node.js, SQLite</p><span class="abrir off">Programa para Windows</span></article>
+    <article class="project-card"><h4>James Tech</h4><p>Site do meu atendimento de informática, com abertura de chamado.</p><p class="tec">Next.js, TypeScript</p><a class="abrir" href="https://jamestechbr.vercel.app" target="_blank" rel="noopener" aria-label="Abrir James Tech">Abrir</a></article>
+  </div>
+</div></section>
 <section id="sobre" class="section"><div class="container">
   <h2 class="section-title">Sobre mim</h2>
   <div class="about-content">
-    <p>Minha trajetória reúne tecnologia, atendimento, organização de informações e resolução de problemas. Tenho experiência prática em suporte de TI, manutenção de computadores, sistemas operacionais, periféricos, redes locais e suporte a usuários.</p>
-    <p>Atualmente trabalho como Assistente Administrativo na MGS, prestando serviços ao Instituto Estadual de Florestas (IEF/MG). Minha rotina envolve triagem, conferência e tramitação de processos no SEI, acompanhamento de demandas e prazos, organização documental, comunicação institucional e atendimento ao público.</p>
-    <p>Também mantenho a James Tech, minha atuação autônoma em informática, e desenvolvo aplicações e ferramentas digitais. Utilizo tecnologias web e serviços de publicação para tirar projetos do papel, testar soluções e aprender na prática.</p>
-    <p>Tenho perfil autodidata, gosto de pesquisar, documentar e compartilhar conhecimento. Meu foco é combinar experiência operacional com curiosidade técnica e capacidade de aprender novas ferramentas.</p>
-    <div class="cta-buttons about-cta"><a href="https://linkedin.com/in/jamesoliveirabr" target="_blank" rel="noopener" class="btn primary">LinkedIn</a><a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener" class="btn secondary">@jamesoliveiramg</a></div>
+    <p>Trabalho com informática desde 2011. Já atendi em lan house, assistência técnica, cartório e hospital, sempre entre o computador e as pessoas que precisam dele funcionando.</p>
+    <p>Hoje sou Assistente Administrativo na MGS, a serviço do Instituto Estadual de Florestas (IEF/MG), onde cuido de processos no SEI, prazos, documentos e atendimento ao público.</p>
+    <p>Por conta própria, mantenho a James Tech e crio aplicativos, do primeiro rascunho à publicação.</p>
   </div>
 </div></section>
 
 <section id="experiencia" class="section"><div class="container">
   <h2 class="section-title">Experiência profissional</h2>
   <div class="experience-item">
-    <div class="experience-header"><h3>Assistente Administrativo</h3><p class="company">MGS – Instituto Estadual de Florestas (IEF/MG)</p><p class="period">Fevereiro de 2026 – Atual</p><p class="location">Guanhães, Minas Gerais</p></div>
+    <div class="experience-header"><h3>Assistente Administrativo</h3><p class="company">MGS, no Instituto Estadual de Florestas (IEF/MG)</p><p class="period">Fevereiro de 2026 até hoje</p><p class="location">Guanhães, Minas Gerais</p></div>
     <ul class="experience-details"><li>Triagem, formalização e acompanhamento de processos administrativos no SEI.</li><li>Conferência de documentos, cadastros e informações antes do encaminhamento das solicitações.</li><li>Controle de demandas, prazos e pendências, com organização de registros e arquivos digitais.</li><li>Elaboração de e-mails, despachos e comunicações internas, apoio em planilhas e atendimento ao público.</li></ul>
     <div class="skills-tags"><span>SEI</span><span>Processos administrativos</span><span>Documentação</span><span>Atendimento</span></div>
   </div>
   <div class="experience-item">
-    <div class="experience-header"><h3>Técnico de Suporte em TI</h3><p class="company">Hospital Regional Imaculada Conceição</p><p class="period">Janeiro de 2024 – Março de 2026</p><p class="location">Guanhães, Minas Gerais</p></div>
+    <div class="experience-header"><h3>Técnico de Suporte em TI</h3><p class="company">Hospital Regional Imaculada Conceição</p><p class="period">Janeiro de 2024 a março de 2026</p><p class="location">Guanhães, Minas Gerais</p></div>
     <ul class="experience-details"><li>Suporte técnico N1/N2 a equipes clínicas, administrativas e de enfermagem em ambiente hospitalar.</li><li>Instalação, configuração e suporte ao sistema de gestão hospitalar SPDATA.</li><li>Diagnóstico e resolução de falhas de hardware e software; abertura e acompanhamento de chamados via GLPI.</li><li>Suporte a Windows, Microsoft Office, impressoras e periféricos, com foco na continuidade operacional.</li></ul>
     <div class="skills-tags"><span>Suporte N1/N2</span><span>GLPI</span><span>SPDATA</span><span>Windows</span></div>
   </div>
   <div class="experience-item">
-    <div class="experience-header"><h3>Técnico de Informática</h3><p class="company">James Tech – atuação autônoma</p><p class="period">Janeiro de 2012 – Atual</p><p class="location">Guanhães, Minas Gerais</p></div>
+    <div class="experience-header"><h3>Técnico de Informática</h3><p class="company">James Tech, autônomo</p><p class="period">Janeiro de 2012 até hoje</p><p class="location">Guanhães, Minas Gerais</p></div>
     <ul class="experience-details"><li>Atendimento técnico presencial local e suporte remoto conforme a natureza do serviço.</li><li>Manutenção preventiva e corretiva, instalação e configuração de Windows e Linux, hardware e periféricos.</li><li>Backup, recuperação de dados, configuração de redes locais e upgrades de hardware.</li><li>Orçamentos, comunicação com clientes, organização de agenda e acompanhamento dos serviços.</li><li>Criação e manutenção de páginas e conteúdos digitais.</li></ul>
     <div class="skills-tags"><span>Windows</span><span>Linux</span><span>Hardware</span><span>Redes</span><span>Suporte remoto</span></div>
   </div>
-  <h3 class="subsection-title">Experiências anteriores</h3>
-  <div class="experience-item"><div class="experience-header"><h3>Técnico de Suporte</h3><p class="company">ASSISTEC</p><p class="period">Fevereiro de 2021 – Outubro de 2021</p></div><ul class="experience-details"><li>Diagnóstico e manutenção preventiva e corretiva de computadores e periféricos.</li><li>Atendimento presencial, registro de ordens de serviço e resolução de problemas de hardware e software.</li></ul></div>
-  <div class="experience-item"><div class="experience-header"><h3>Auxiliar de Cartório</h3><p class="company">Cartório Catão – Registro de Imóveis</p><p class="period">Outubro de 2019 – Fevereiro de 2021</p></div><ul class="experience-details"><li>Organização, arquivamento, digitação, formatação e conferência de documentos imobiliários.</li><li>Atendimento ao público e suporte a sistemas internos.</li></ul></div>
-  <div class="experience-item"><div class="experience-header"><h3>Caixa / Atendente</h3><p class="company">Lan House Alphanet e Alternativa Lan House</p><p class="period">Agosto de 2011 – Agosto de 2013</p></div><ul class="experience-details"><li>Atendimento ao público, operação de caixa e controle de pagamentos.</li><li>Suporte básico aos usuários e equipamentos.</li></ul></div>
+  <h3 class="grupo">Experiências anteriores</h3>
+  <div class="experience-item"><div class="experience-header"><h3>Técnico de Suporte</h3><p class="company">ASSISTEC</p><p class="period">Fevereiro de 2021 a outubro de 2021</p></div><ul class="experience-details"><li>Diagnóstico e manutenção preventiva e corretiva de computadores e periféricos.</li><li>Atendimento presencial, registro de ordens de serviço e resolução de problemas de hardware e software.</li></ul></div>
+  <div class="experience-item"><div class="experience-header"><h3>Auxiliar de Cartório</h3><p class="company">Cartório Catão, Registro de Imóveis</p><p class="period">Outubro de 2019 a fevereiro de 2021</p></div><ul class="experience-details"><li>Organização, arquivamento, digitação, formatação e conferência de documentos imobiliários.</li><li>Atendimento ao público e suporte a sistemas internos.</li></ul></div>
+  <div class="experience-item"><div class="experience-header"><h3>Caixa / Atendente</h3><p class="company">Lan House Alphanet e Alternativa Lan House</p><p class="period">Agosto de 2011 a agosto de 2013</p></div><ul class="experience-details"><li>Atendimento ao público, operação de caixa e controle de pagamentos.</li><li>Suporte básico aos usuários e equipamentos.</li></ul></div>
 </div></section>
 
 <section id="formacao" class="section"><div class="container">
   <h2 class="section-title">Formação</h2>
-  <div class="education-grid"><div class="education-item"><h3>Tecnólogo em Sistemas para Internet</h3><p class="institution">Anhanguera Educacional</p><p class="period">2024 – conclusão prevista em janeiro de 2027</p></div></div>
-  <h2 class="section-title certificates-title">Formação técnica e cursos</h2>
-  <ul class="certificates-list"><li>Técnico em Informática</li><li>Desenvolvimento Web Full Stack – Digital House</li><li>Fundamentos da Programação – Digital House</li><li>Minicamp Dev & Data – XP Educação</li><li>Cisco NDG Linux Unhatched</li><li>Cisco Networking – Network Defense</li><li>Desenvolvimento Web – curso.dev (2025)</li></ul>
+  <div class="education-grid"><div class="education-item"><h3>Tecnólogo em Sistemas para Internet</h3><p class="institution">Anhanguera Educacional</p><p class="period">Início em 2024, conclusão prevista para janeiro de 2027</p></div></div>
+  <h3 class="grupo">Formação técnica e cursos</h3>
+  <ul class="certificates-list"><li>Técnico em Informática</li><li>Desenvolvimento Web Full Stack, Digital House</li><li>Fundamentos da Programação, Digital House</li><li>Minicamp Dev & Data, XP Educação</li><li>Cisco NDG Linux Unhatched</li><li>Cisco Networking, Network Defense</li><li>Desenvolvimento Web, curso.dev (2025)</li></ul>
 </div></section>
 
 <section id="habilidades" class="section"><div class="container">
   <h2 class="section-title">Competências</h2>
   <div class="skills-container">
     <div class="skill-category"><h3>Suporte e infraestrutura</h3><div class="skills-tags"><span>Suporte N1/N2</span><span>Help Desk / Service Desk</span><span>Windows</span><span>Linux</span><span>Hardware</span><span>Montagem e manutenção de PCs</span><span>Redes locais</span><span>Impressoras e periféricos</span><span>Backup e recuperação de dados</span><span>GLPI</span><span>SPDATA</span></div></div>
-    <div class="skill-category"><h3>Desenvolvimento e ferramentas digitais</h3><div class="skills-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Electron</span><span>SQLite</span><span>Supabase</span><span>Git e GitHub</span><span>Vercel</span><span>WordPress</span></div><p>Conhecimentos aplicados em projetos próprios, protótipos, manutenção e publicação de aplicações. Não representam, necessariamente, experiência profissional especializada em cada tecnologia.</p></div>
+    <div class="skill-category"><h3>Desenvolvimento e ferramentas digitais</h3><div class="skills-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Electron</span><span>SQLite</span><span>Supabase</span><span>Git e GitHub</span><span>Vercel</span><span>WordPress</span></div><p class="nota">Usadas em projetos próprios.</p></div>
     <div class="skill-category"><h3>Administrativo e comunicação</h3><div class="skills-tags"><span>SEI</span><span>Conferência documental</span><span>Tramitação de processos</span><span>Controle de prazos</span><span>Redação profissional</span><span>Pesquisa e interpretação</span><span>Microsoft Office</span><span>Atendimento ao público</span><span>Organização de informações</span></div></div>
     <div class="skill-category"><h3>Competências profissionais</h3><div class="skills-tags"><span>Resolução de problemas</span><span>Comunicação clara</span><span>Autonomia</span><span>Aprendizagem autodidata</span><span>Organização</span><span>Atenção aos detalhes</span><span>Adaptabilidade</span></div></div>
   </div>
 </div></section>
 
-<section id="projetos" class="section"><div class="container">
-  <h2 class="section-title">Projetos selecionados</h2>
-  <div class="projects-grid">
-    <div class="project-card"><div class="project-header"><h3>Ponto Fácill</h3></div><p>Aplicação desktop offline para controle de ponto, com banco de dados local, relatórios e rotinas administrativas.</p><div class="project-tech"><span>Electron</span><span>Node.js</span><span>SQLite</span><span>Windows</span></div></div>
-    <div class="project-card"><div class="project-header"><h3>Vereda</h3><a href="https://vereda-beige.vercel.app" target="_blank" rel="noopener" class="project-link"><i class="fas fa-external-link-alt"></i></a></div><p>Projeto web de apoio à organização dos estudos e preparação para vestibulares.</p><div class="project-tech"><span>Aplicação web</span><span>Educação</span></div></div>
-    <div class="project-card"><div class="project-header"><h3>Respira</h3><a href="https://respira-nine.vercel.app" target="_blank" rel="noopener" class="project-link"><i class="fas fa-external-link-alt"></i></a></div><p>Aplicação digital com recursos de apoio a pessoas que desejam parar de fumar.</p><div class="project-tech"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span></div></div>
-    <div class="project-card"><div class="project-header"><h3>James Tech</h3><a href="https://jamestechbr.vercel.app" target="_blank" rel="noopener" class="project-link"><i class="fas fa-external-link-alt"></i></a></div><p>Serviços de suporte técnico, manutenção e soluções de informática.</p><div class="project-tech"><span>Next.js</span><span>TypeScript</span><span>Vercel</span></div></div>
-    <div class="project-card"><div class="project-header"><h3>TimerBJJ</h3><a href="https://timerbjj.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Abrir TimerBJJ"><i class="fas fa-external-link-alt"></i></a></div><p>Timer de Jiu-Jitsu gratuito para qualquer academia, com placar, tela de TV e cinco idiomas.</p><div class="project-tech"><span>React</span><span>TypeScript</span><span>Vite</span></div></div>
-    <div class="project-card"><div class="project-header"><h3>ColiseuAX Timer</h3><a href="https://coliseu-ax-timer.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Abrir ColiseuAX Timer"><i class="fas fa-external-link-alt"></i></a></div><p>Timer e placar de Jiu-Jitsu feito sob medida para uma academia, para TV, celular e computador.</p><div class="project-tech"><span>React</span><span>TypeScript</span><span>Android TV</span></div></div>
-    <div class="project-card"><div class="project-header"><h3>GitHub</h3><a href="https://github.com/jamesismos" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i></a></div><p>Repositórios, experimentos, ferramentas e projetos em desenvolvimento.</p><div class="project-tech"><span>Código</span><span>Projetos autorais</span></div></div>
-  </div>
-</div></section>
-
-<section id="contato" class="section"><div class="container"><h2 class="section-title">Contato</h2>
-  <div class="contact-grid"><div class="contact-info"><h3>Vamos conversar</h3><ul class="contact-list">
-    <li><i class="fas fa-envelope"></i><a href="mailto:contatejamesoliveira@gmail.com">contatejamesoliveira@gmail.com</a></li>
-    <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/5533988377981" target="_blank" rel="noopener">(33) 98837-7981</a></li>
-    <li><i class="fab fa-linkedin"></i><a href="https://linkedin.com/in/jamesoliveirabr" target="_blank" rel="noopener">LinkedIn</a></li>
-    <li><i class="fab fa-github"></i><a href="https://github.com/jamesismos" target="_blank" rel="noopener">GitHub</a></li>
-    <li><i class="fab fa-instagram"></i><a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener">@jamesoliveiramg</a></li>
-  </ul></div></div>
+<section id="contato" class="section"><div class="container">
+  <h2 class="section-title">Contato</h2>
+  <ul class="contact-list">
+    <li><a href="https://wa.me/5533988377981" target="_blank" rel="noopener"><b>WhatsApp</b><span>(33) 98837-7981</span></a></li>
+    <li><a href="mailto:contatejamesoliveira@gmail.com"><b>E-mail</b><span>contatejamesoliveira@gmail.com</span></a></li>
+    <li><a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener"><b>Instagram</b><span>@jamesoliveiramg</span></a></li>
+    <li><a href="https://linkedin.com/in/jamesoliveirabr" target="_blank" rel="noopener"><b>LinkedIn</b><span>jamesoliveirabr</span></a></li>
+    <li><a href="https://github.com/jamesismos" target="_blank" rel="noopener"><b>GitHub</b><span>jamesismos</span></a></li>
+    <li><a href="curriculo"><b>Currículo</b><span>Ver ou salvar em PDF</span></a></li>
+  </ul>
 </div></section>
 </main>
-<footer><div class="container"><p>&copy; 2026 James Oliveira. Desenvolvido por <a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener">@jamesoliveiramg</a>.</p><div class="social-links"><a href="https://linkedin.com/in/jamesoliveirabr" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a><a href="https://github.com/jamesismos" target="_blank" rel="noopener"><i class="fab fa-github"></i></a><a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a><a href="mailto:contatejamesoliveira@gmail.com"><i class="fas fa-envelope"></i></a></div></div></footer>
+<footer><div class="container">&copy; 2026 James Oliveira &middot; <a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener">@jamesoliveiramg</a></div></footer>
 <script src="js/script.js"></script>
 </body>
 </html>
