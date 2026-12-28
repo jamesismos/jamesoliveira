@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Todos os aplicativos de James Oliveira, com imagens reais: Respira, Vereda, Travessia, TimerBJJ, Ponto Fácill e outros.">
+  <meta name="theme-color" content="#1c1a24">
+  <meta property="og:title" content="Apps de James Oliveira">
+  <meta property="og:description" content="Aplicativos que eu criei. Toque em um para ver como é.">
+  <meta property="og:image" content="https://jamesoliveira.vercel.app/img/apps/og.png">
+  <title>Apps | James Oliveira</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/apps.css">
+</head>
+<body>
+<header class="barra">
+  <a href="./">James Oliveira</a>
+  <time id="relogio"></time>
+  <a href="curriculo">Currículo</a>
+</header>
+<main>
+  <h1>Aplicativos</h1>
+  <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg>
+    <input id="busca" type="search" placeholder="Procurar um app" aria-label="Procurar um app" autocomplete="off"></label>
+  <ul class="grade">
+    <li><a class="app" id="respira" href="https://respirabr.vercel.app" data-desc="Ajuda quem quer parar de fumar, com diário de gatilhos e apoio na hora da vontade." data-tec="Next.js, TypeScript, Tailwind CSS"><img src="img/apps/respira.webp" alt="" width="256" height="256"><span>Respira</span></a></li>
+    <li><a class="app" id="vereda" href="https://appvereda.vercel.app" data-desc="Organiza os estudos para o vestibular da UEMG, com as questões oficiais das provas." data-tec="Aplicação web"><img src="img/apps/vereda.webp" alt="" width="256" height="256"><span>Vereda</span></a></li>
+    <li><a class="app" id="travessia" href="https://apptravessia.vercel.app" data-desc="Estudo de Direito com questões oficiais da OAB e lei seca." data-tec="HTML, CSS, JavaScript"><img src="img/apps/travessia.webp" alt="" width="256" height="256"><span>Travessia</span></a></li>
+    <li><a class="app" id="timerbjj" href="https://timerbjj.vercel.app" data-desc="Timer e placar de Jiu-Jitsu para qualquer academia, em cinco idiomas." data-tec="React, TypeScript, Vite"><img src="img/apps/timerbjj.webp" alt="" width="256" height="256"><span>TimerBJJ</span></a></li>
+    <li><a class="app" id="ponto" href="https://pontofacill-app.vercel.app" data-desc="Controle de ponto com PIN, banco de horas e relatório em Excel." data-tec="Electron, SQLite, WebAssembly"><img src="img/apps/ponto.webp" alt="" width="256" height="256"><span>Ponto Fácill</span></a></li>
+    <li><a class="app" id="letras" href="https://yt-letras.vercel.app/pt/" data-desc="Extensão que mostra a letra ao lado do vídeo no YouTube e traduz." data-tec="Extensão de navegador, JavaScript"><img src="img/apps/letras.webp" alt="" width="256" height="256"><span>Letras Livres</span></a></li>
+    <li><a class="app" id="coleta" href="https://coletaflorestal.vercel.app" data-desc="Inventário de árvores em campo, com opção de salvar na nuvem por código." data-tec="Aplicação web"><img src="img/apps/coleta.webp" alt="" width="256" height="256"><span>Coleta Florestal</span></a></li>
+    <li><a class="app" id="jamesystem" href="https://jamesystem.vercel.app" data-desc="Catálogo de ferramentas para criar software, em português e inglês." data-tec="Next.js, TypeScript"><img src="img/apps/jamesystem.webp" alt="" width="256" height="256"><span>Jamesystem</span></a></li>
+    <li><a class="app" id="coliseuax" href="https://coliseuax.vercel.app" data-desc="Timer e placar de Jiu-Jitsu de uma academia, para TV, celular e computador." data-tec="React, TypeScript, Android TV"><img src="img/apps/coliseuax.webp" alt="" width="256" height="256"><span>ColiseuAX Timer</span></a></li>
+    <li><a class="app" id="jamestech" href="https://jamestechbr.vercel.app" data-desc="Site do meu atendimento de informática, com abertura de chamado." data-tec="Next.js, TypeScript"><img src="img/apps/jamestech.webp" alt="" width="256" height="256"><span>James Tech</span></a></li>
+  </ul>
+  <p id="vazio" role="status" hidden>Nenhum app com esse nome.</p>
+</main>
+<nav class="dock" aria-label="Sobre mim">
+  <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg><span>Sobre mim</span></a>
+  <a href="curriculo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></svg><span>Currículo</span></a>
+  <a href="https://wa.me/5533988377981" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500l1.300-4.400A8.500 8.500 0 1 1 8 19.300z"/><path d="M9 9.500c.3 2.500 2.500 4.900 5.300 5.500"/></svg><span>WhatsApp</span></a>
+  <a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.200 6.800v.01"/></svg><span>@jamesoliveiramg</span></a>
+</nav>
+<dialog id="janela" aria-labelledby="titulo">
+  <header><h2 id="titulo"></h2><button type="button" id="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <img id="tela" alt="" width="1280" height="720">
+  <div class="info"><div><p id="desc"></p><p id="tec"></p></div><a id="abrir" target="_blank" rel="noopener">Abrir o app</a></div>
+</dialog>
+<script src="js/apps.js"></script>
+</body>
+</html>

@@ -3,7 +3,10 @@
 Site pessoal em HTML, CSS e JavaScript puro.
 
 - `index.html`: projetos, experiência, formação, competências e contato
+- `apps.html`: menu de aplicativos em tela cheia, em `/apps` (`/apps#respira` abre um app direto)
 - `curriculo.html`: currículo para ler ou salvar em PDF, em `/curriculo`
+- `img/apps/`: ícone (`nome.webp`) e tela real (`nome-tela.webp`) de cada app; trocar quando o visual do app mudar
+- `css/apps.css` e `js/apps.js`: visual e busca do menu de aplicativos
 - `css/styles.css` e `js/script.js`: visual, modo escuro e menu
 
 Para ver no computador: `npx serve .`

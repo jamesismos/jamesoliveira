@@ -76,7 +76,11 @@ h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -0
   padding: 1.4rem;
 }
 .project-card { display: flex; flex-direction: column; gap: 0.5rem; }
-.project-card h4 { font-size: 1.2rem; }
+.project-card { overflow: hidden; }
+.project-card h4 { font-size: 1.2rem; display: flex; align-items: center; gap: 0.7rem; }
+.project-card h4 img { border-radius: 23%; }
+.project-card .tela { display: block; width: calc(100% + 2.8rem); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; margin: -1.4rem -1.4rem 0.6rem; border-bottom: 1px solid var(--linha); }
+.todos { margin: 0 0 2rem; display: flex; }
 .tec { font-size: 0.9rem; color: var(--suave); }
 .abrir { margin-top: auto; padding-top: 0.6rem; font-weight: 600; align-self: flex-start; }
 .abrir.off { color: var(--suave); font-weight: 400; }
