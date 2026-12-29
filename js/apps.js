@@ -18,9 +18,29 @@ function abrir(app) {
   $('aviso').hidden = !app.dataset.aviso;
   $('abrir').href = app.href;
   $('abrir').textContent = app.dataset.botao || 'Abrir o app';
+  $('mandar').textContent = 'Compartilhar';
   if (!janela.open) janela.showModal();
   history.replaceState(null, '', `#${app.id}`);
 }
+
+// Manda o endereço do app. Sem a janela do celular, copia o link.
+$('mandar').addEventListener('click', async () => {
+  const url = $('abrir').href;
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: $('titulo').textContent, url });
+    } catch {
+      // a pessoa desistiu
+    }
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    $('mandar').textContent = 'Link copiado';
+  } catch {
+    $('mandar').textContent = 'Não copiou. Tente de novo.';
+  }
+});
 
 // Currículo e certificados abrem aqui dentro, sem sair do menu.
 function mostrar(link) {

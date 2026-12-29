@@ -53,6 +53,8 @@ dialog > img { display: block; width: 100%; height: auto; max-height: 62dvh; obj
 #onde li { padding: 0.2rem 0.75rem; border: 1px solid currentColor; border-radius: 99px; font-size: 1rem; }
 #aviso { margin-top: 0.7rem; font-weight: 600; }
 #tec { margin-top: 0.3rem; color: var(--suave); font-size: 0.95rem; }
+.acoes { flex: none; display: flex; flex-direction: column; gap: 0.6rem; }
+#mandar { min-height: 2.9rem; padding: 0.6rem 1.4rem; border: 1px solid currentColor; border-radius: 99px; background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
 #abrir { flex: none; padding: 0.8rem 1.6rem; border-radius: 99px; background: #ffffff; color: var(--fundo); font-weight: 700; }
 
 /* Pasta de documentos e carteira */
