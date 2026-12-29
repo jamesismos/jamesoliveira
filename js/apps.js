@@ -20,12 +20,30 @@ apps.forEach((app) =>
   app.addEventListener('click', (e) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey || !janela.showModal) return;
     e.preventDefault();
-    abrir(app);
+    const outra = app.dataset.janela && $(app.dataset.janela);
+    if (outra) {
+      outra.showModal();
+      history.replaceState(null, '', `#${outra.id}`);
+    } else abrir(app);
   }),
 );
-$('fechar').addEventListener('click', () => janela.close());
-janela.addEventListener('click', (e) => e.target === janela && janela.close());
-janela.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+document.querySelectorAll('dialog').forEach((d) => {
+  d.querySelector('.fechar').addEventListener('click', () => d.close());
+  d.addEventListener('click', (e) => e.target === d && d.close());
+  d.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+});
+document.querySelectorAll('.copiar').forEach((b) => {
+  const texto = b.textContent;
+  b.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(b.dataset.copia);
+      b.textContent = 'Copiado';
+    } catch {
+      b.textContent = 'Não copiou. Use o QR Code.';
+    }
+    setTimeout(() => (b.textContent = texto), 2500);
+  });
+});
 
 $('busca').addEventListener('input', (e) => {
   const q = simples(e.target.value.trim());
@@ -40,7 +58,7 @@ $('busca').addEventListener('input', (e) => {
 });
 $('busca').addEventListener('keydown', (e) => {
   const primeiro = apps.find((a) => !a.parentElement.hidden);
-  if (e.key === 'Enter' && e.target.value.trim() && primeiro) abrir(primeiro);
+  if (e.key === 'Enter' && e.target.value.trim() && primeiro) primeiro.click();
 });
 
 const hora = () => {
@@ -49,5 +67,6 @@ const hora = () => {
 hora();
 setInterval(hora, 10000);
 
-const pedido = location.hash && document.getElementById(location.hash.slice(1));
-if (pedido && pedido.classList.contains('app')) abrir(pedido);
+const nome = location.hash.slice(1);
+const pedido = nome && ($(`abre-${nome}`) || $(nome));
+if (pedido && pedido.classList.contains('app')) pedido.click();

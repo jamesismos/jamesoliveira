@@ -21,10 +21,10 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 .busca input::placeholder { color: var(--suave); opacity: 1; }
 .busca input::-webkit-search-cancel-button { filter: invert(1) grayscale(1); }
 
-.grade { width: 100%; margin: auto 0; padding: 2rem 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.6rem 1rem; }
+.grade { width: 100%; margin: auto 0; padding: 2rem 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.6rem 0.6rem; }
 .filtrando .grade { margin-top: 0; }
 .app { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; padding: 1.2rem 0.5rem; border-radius: 1.6rem; text-align: center; font-size: 1.1rem; font-weight: 600; line-height: 1.25; }
-.app img { width: clamp(6rem, 11vw, 9rem); height: auto; aspect-ratio: 1; border-radius: 23%; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.16); transition: transform 0.16s; }
+.app img { width: clamp(6rem, 10vw, 8.5rem); height: auto; aspect-ratio: 1; border-radius: 23%; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.16); transition: transform 0.16s; }
 .app:hover { background: var(--alto); }
 .app:hover img, .app:focus-visible img { transform: scale(1.05); }
 .app:active img { transform: scale(0.96); }
@@ -39,12 +39,28 @@ dialog[open] { animation: abre 0.18s ease-out; }
 @keyframes abre { from { transform: scale(0.94); opacity: 0; } }
 dialog header { display: flex; align-items: center; justify-content: space-between; padding: 0.5rem 0.6rem 0.5rem 1.3rem; }
 dialog h2 { font-size: 1.15rem; }
-dialog button { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 0; border-radius: 50%; background: var(--linha); color: inherit; cursor: pointer; }
+dialog .fechar { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 0; border-radius: 50%; background: var(--linha); color: inherit; cursor: pointer; }
 dialog > img { display: block; width: 100%; height: auto; max-height: 62dvh; object-fit: cover; object-position: top; background: var(--fundo); }
 .info { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.2rem 1.3rem 1.3rem; }
 #desc { font-size: 1.1rem; }
 #tec { margin-top: 0.3rem; color: var(--suave); font-size: 0.95rem; }
 #abrir { flex: none; padding: 0.8rem 1.6rem; border-radius: 99px; background: #ffffff; color: var(--fundo); font-weight: 700; }
+
+/* Pasta de documentos e carteira */
+.pequena { width: min(44rem, calc(100vw - 1.5rem)); }
+.arquivos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; padding: 0.8rem 1rem 1.6rem; }
+.arquivos a { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; height: 100%; padding: 1.2rem 0.5rem; border-radius: 1rem; text-align: center; font-weight: 600; line-height: 1.3; }
+.arquivos a:hover { background: var(--linha); }
+.arquivos svg, .arquivos img { width: auto; height: 7rem; }
+.arquivos img { border-radius: 50%; }
+dialog:focus, dialog:focus-visible { outline: none; }
+.recado { padding: 0.3rem 1.3rem 1rem; color: var(--suave); }
+.moedas { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 0 1.3rem 1.4rem; }
+.moedas section { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; padding: 1.1rem; background: var(--fundo); border-radius: 1rem; text-align: center; min-width: 0; }
+.moedas h3 { font-size: 1.15rem; }
+.moedas img { width: 11rem; height: 11rem; border-radius: 0.6rem; }
+.moedas code { font-size: 0.85rem; color: var(--suave); overflow-wrap: anywhere; }
+.copiar { width: 100%; min-height: 3rem; margin-top: auto; border: 0; border-radius: 99px; background: #ffffff; color: var(--fundo); font: inherit; font-weight: 700; cursor: pointer; }
 
 @media (max-width: 1000px) { .grade { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 760px) {
@@ -55,6 +71,10 @@ dialog > img { display: block; width: 100%; height: auto; max-height: 62dvh; obj
   .app img { width: min(24vw, 7rem); }
   .dock a { padding: 0 0.95rem; }
   .dock a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .arquivos { padding: 0.4rem 0.5rem 1rem; }
+  .arquivos a { font-size: 0.9rem; }
+  .arquivos svg, .arquivos img { height: 5.5rem; }
+  .moedas { grid-template-columns: 1fr; padding: 0 0.8rem 1rem; }
   .info { flex-direction: column; align-items: stretch; text-align: left; }
   #abrir { text-align: center; }
 }

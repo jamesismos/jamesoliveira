@@ -33,6 +33,8 @@
     <li><a class="app" id="jamesystem" href="https://jamesystem.vercel.app" data-desc="Catálogo de ferramentas para criar software, em português e inglês." data-tec="Next.js, TypeScript"><img src="img/apps/jamesystem.webp" alt="" width="256" height="256"><span>Jamesystem</span></a></li>
     <li><a class="app" id="coliseuax" href="https://coliseuax.vercel.app" data-desc="Timer e placar de Jiu-Jitsu de uma academia, para TV, celular e computador." data-tec="React, TypeScript, Android TV"><img src="img/apps/coliseuax.webp" alt="" width="256" height="256"><span>ColiseuAX Timer</span></a></li>
     <li><a class="app" id="jamestech" href="https://jamestechbr.vercel.app" data-desc="Site do meu atendimento de informática, com abertura de chamado." data-tec="Next.js, TypeScript"><img src="img/apps/jamestech.webp" alt="" width="256" height="256"><span>James Tech</span></a></li>
+    <li><a class="app" id="abre-documentos" href="curriculo" data-janela="documentos" data-desc="currículo certificados pdf linkedin github"><img src="img/apps/documentos.svg" alt="" width="256" height="256"><span>Documentos</span></a></li>
+    <li><a class="app" id="abre-carteira" href="#carteira" data-janela="carteira" data-desc="apoiar doar pix bitcoin café"><img src="img/apps/carteira.svg" alt="" width="256" height="256"><span>Carteira</span></a></li>
   </ul>
   <p id="vazio" role="status" hidden>Nenhum app com esse nome.</p>
 </main>
@@ -43,9 +45,25 @@
   <a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.200 6.800v.01"/></svg><span>@jamesoliveiramg</span></a>
 </nav>
 <dialog id="janela" aria-labelledby="titulo">
-  <header><h2 id="titulo"></h2><button type="button" id="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <header><h2 id="titulo"></h2><button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
   <img id="tela" alt="" width="1280" height="720">
   <div class="info"><div><p id="desc"></p><p id="tec"></p></div><a id="abrir" target="_blank" rel="noopener">Abrir o app</a></div>
+</dialog>
+<dialog id="documentos" class="pequena" aria-labelledby="t-doc">
+  <header><h2 id="t-doc">Documentos</h2><button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <ul class="arquivos">
+    <li><a href="curriculo"><svg class="folha" viewBox="0 0 60 76" aria-hidden="true"><path d="M4 2h36l16 16v56H4z" fill="#fff" stroke="none"/><path d="M40 2l16 16H40z" fill="#c9c5d6" stroke="none"/><path d="M14 32h32M14 42h32M14 52h20" stroke="#8b86a0" stroke-width="4"/></svg><span>Currículo</span></a></li>
+    <li><a href="img/Boas%20Pr%C3%A1ticas%20de%20Ciberseguran%C3%A7a%20(Cybersecurity%20Awareness).png" target="_blank" rel="noopener"><img src="img/Boas%20Pr%C3%A1ticas%20de%20Ciberseguran%C3%A7a%20(Cybersecurity%20Awareness).png" alt="" width="800" height="800" loading="lazy"><span>Boas Práticas de Cibersegurança</span></a></li>
+    <li><a href="img/Fundamentos%20em%20Inform%C3%A1tica.png" target="_blank" rel="noopener"><img src="img/Fundamentos%20em%20Inform%C3%A1tica.png" alt="" width="800" height="800" loading="lazy"><span>Fundamentos em Informática</span></a></li>
+  </ul>
+</dialog>
+<dialog id="carteira" class="pequena" aria-labelledby="t-car">
+  <header><h2 id="t-car">Carteira</h2><button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <p class="recado">Os apps são de graça. Se algum ajudou você, dá para apoiar por aqui.</p>
+  <div class="moedas">
+    <section><h3>Bitcoin</h3><img src="img/apps/qr-bitcoin.svg" alt="QR Code da carteira Bitcoin" width="200" height="200" loading="lazy"><code>bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz</code><button type="button" class="copiar" data-copia="bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz">Copiar endereço</button></section>
+    <section><h3>Pix</h3><img src="img/apps/qr-pix.svg" alt="QR Code do Pix" width="200" height="200" loading="lazy"><code>c23396a1-9c0e-4795-919e-d48e528074f2</code><button type="button" class="copiar" data-copia="00020126580014br.gov.bcb.pix0136c23396a1-9c0e-4795-919e-d48e528074f25204000053039865802BR5914JAMES OLIVEIRA6008GUANHAES62070503***6304DFD9">Copiar código Pix</button></section>
+  </div>
 </dialog>
 <script src="js/apps.js"></script>
 </body>
