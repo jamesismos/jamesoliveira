@@ -59,3 +59,4 @@ jamesoliveira
 - Regras próprias, decisões e telas importantes: acrescente aqui (o bloco comum acima é atualizado pelo standards).
 - Página `/apps`: papel de parede em `img/fundo.svg` (morros de Minas, com o pingo da marca como sol). O sol é um pouco mais escuro que o pingo para o nome do app continuar legível em cima dele. Busca, barra de baixo e janelas são translúcidas; os ícones não.
 - Trocou o logo de um app? Atualize `img/apps/<app>.webp`, `<app>-tela.webp` e `og.png` na mesma tarefa.
+- LiftTrove, MendAtlas, LessonTrail, RitualGrid e NearDeck entraram em 29/12/2026, a pedido do James, em `apps.html`, `index.html` e `curriculo.html`. App novo entra nos três.
