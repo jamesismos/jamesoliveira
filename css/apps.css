@@ -24,10 +24,10 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 .busca input::placeholder { color: var(--suave); opacity: 1; }
 .busca input::-webkit-search-cancel-button { filter: invert(1) grayscale(1); }
 
-.grade { width: 100%; margin: auto 0; padding: 2rem 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 1.6rem 0.4rem; }
+.grade { width: 100%; margin: auto 0; padding: 2rem 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 1.6rem 0.4rem; }
 .filtrando .grade { margin-top: 0; }
 .app { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; padding: 1.2rem 0.5rem; border-radius: 1.6rem; text-align: center; font-size: 1.1rem; font-weight: 600; line-height: 1.25; }
-.app img { width: clamp(6rem, 10vw, 8.5rem); height: auto; aspect-ratio: 1; border-radius: 23%; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.16); transition: transform 0.16s; }
+.app img { width: clamp(6rem, 8.6vw, 8rem); height: auto; aspect-ratio: 1; border-radius: 23%; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.16); transition: transform 0.16s; }
 .app:hover { background: var(--alto); }
 .app:hover img, .app:focus-visible img { transform: scale(1.05); }
 .app:active img { transform: scale(0.96); }
