@@ -62,6 +62,19 @@ dialog:focus, dialog:focus-visible { outline: none; }
 .moedas code { font-size: 0.85rem; color: var(--suave); overflow-wrap: anywhere; }
 .copiar { width: 100%; min-height: 3rem; margin-top: auto; border: 0; border-radius: 99px; background: #ffffff; color: var(--fundo); font: inherit; font-weight: 700; cursor: pointer; }
 
+/* Sobre mim, currículo e certificados */
+.sobre { display: grid; grid-template-columns: 9rem 1fr; gap: 1.4rem; padding: 0.5rem 1.3rem 1.2rem; }
+.sobre > img { width: 9rem; height: 9rem; border-radius: 1.4rem; object-fit: cover; }
+.sobre p + p { margin-top: 0.8rem; }
+.sobre .nome { font-size: 1.4rem; font-weight: 700; }
+.sobre .cargo { margin-top: 0.2rem; color: var(--suave); }
+.contatos { display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0 1.3rem 1.4rem; }
+.contatos a { display: flex; align-items: center; min-height: 2.9rem; padding: 0 1.1rem; border-radius: 99px; background: var(--fundo); font-weight: 600; }
+.contatos a:hover { background: var(--linha); }
+#visor iframe { display: block; width: 100%; height: min(78vh, 60rem); border: 0; background: #eef1f5; }
+#visor img { display: block; width: min(32rem, 88%, 74vh); height: auto; margin: 0.3rem auto 1.5rem; border-radius: 50%; }
+#visor [hidden] { display: none; }
+
 @media (max-width: 1000px) { .grade { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 760px) {
   .barra { padding: 0 0.5rem; font-size: 0.88rem; }
@@ -74,6 +87,8 @@ dialog:focus, dialog:focus-visible { outline: none; }
   .arquivos { padding: 0.4rem 0.5rem 1rem; }
   .arquivos a { font-size: 0.9rem; }
   .arquivos svg, .arquivos img { height: 5.5rem; }
+  .sobre { grid-template-columns: 1fr; }
+  .sobre > img { width: 6.5rem; height: 6.5rem; }
   .moedas { grid-template-columns: 1fr; padding: 0 0.8rem 1rem; }
   .info { flex-direction: column; align-items: stretch; text-align: left; }
   #abrir { text-align: center; }

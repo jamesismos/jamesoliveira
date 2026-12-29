@@ -14,9 +14,9 @@
 </head>
 <body>
 <header class="barra">
-  <a href="./">James Oliveira</a>
+  <a href="./#sobre" data-janela="sobre">James Oliveira</a>
   <time id="relogio"></time>
-  <a href="curriculo">Currículo</a>
+  <a href="curriculo" data-janela="visor" data-titulo="Currículo">Currículo</a>
 </header>
 <main>
   <h1>Aplicativos</h1>
@@ -39,8 +39,8 @@
   <p id="vazio" role="status" hidden>Nenhum app com esse nome.</p>
 </main>
 <nav class="dock" aria-label="Sobre mim">
-  <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg><span>Sobre mim</span></a>
-  <a href="curriculo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></svg><span>Currículo</span></a>
+  <a href="./#sobre" data-janela="sobre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg><span>Sobre mim</span></a>
+  <a href="curriculo" data-janela="visor" data-titulo="Currículo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></svg><span>Currículo</span></a>
   <a href="https://wa.me/5533988377981" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500l1.300-4.400A8.500 8.500 0 1 1 8 19.300z"/><path d="M9 9.500c.3 2.500 2.500 4.900 5.300 5.500"/></svg><span>WhatsApp</span></a>
   <a href="https://instagram.com/jamesoliveiramg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.200 6.800v.01"/></svg><span>@jamesoliveiramg</span></a>
 </nav>
@@ -52,9 +52,9 @@
 <dialog id="documentos" class="pequena" aria-labelledby="t-doc">
   <header><h2 id="t-doc">Documentos</h2><button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
   <ul class="arquivos">
-    <li><a href="curriculo"><svg class="folha" viewBox="0 0 60 76" aria-hidden="true"><path d="M4 2h36l16 16v56H4z" fill="#fff" stroke="none"/><path d="M40 2l16 16H40z" fill="#c9c5d6" stroke="none"/><path d="M14 32h32M14 42h32M14 52h20" stroke="#8b86a0" stroke-width="4"/></svg><span>Currículo</span></a></li>
-    <li><a href="img/Boas%20Pr%C3%A1ticas%20de%20Ciberseguran%C3%A7a%20(Cybersecurity%20Awareness).png" target="_blank" rel="noopener"><img src="img/Boas%20Pr%C3%A1ticas%20de%20Ciberseguran%C3%A7a%20(Cybersecurity%20Awareness).png" alt="" width="800" height="800" loading="lazy"><span>Boas Práticas de Cibersegurança</span></a></li>
-    <li><a href="img/Fundamentos%20em%20Inform%C3%A1tica.png" target="_blank" rel="noopener"><img src="img/Fundamentos%20em%20Inform%C3%A1tica.png" alt="" width="800" height="800" loading="lazy"><span>Fundamentos em Informática</span></a></li>
+    <li><a href="curriculo" data-janela="visor" data-titulo="Currículo"><svg class="folha" viewBox="0 0 60 76" aria-hidden="true"><path d="M4 2h36l16 16v56H4z" fill="#fff" stroke="none"/><path d="M40 2l16 16H40z" fill="#c9c5d6" stroke="none"/><path d="M14 32h32M14 42h32M14 52h20" stroke="#8b86a0" stroke-width="4"/></svg><span>Currículo</span></a></li>
+    <li><a href="img/Boas%20Pr%C3%A1ticas%20de%20Ciberseguran%C3%A7a%20(Cybersecurity%20Awareness).png" data-janela="visor" data-titulo="Boas Práticas de Cibersegurança"><img src="img/Boas%20Pr%C3%A1ticas%20de%20Ciberseguran%C3%A7a%20(Cybersecurity%20Awareness).png" alt="" width="800" height="800" loading="lazy"><span>Boas Práticas de Cibersegurança</span></a></li>
+    <li><a href="img/Fundamentos%20em%20Inform%C3%A1tica.png" data-janela="visor" data-titulo="Fundamentos em Informática"><img src="img/Fundamentos%20em%20Inform%C3%A1tica.png" alt="" width="800" height="800" loading="lazy"><span>Fundamentos em Informática</span></a></li>
   </ul>
 </dialog>
 <dialog id="carteira" class="pequena" aria-labelledby="t-car">
@@ -64,6 +64,30 @@
     <section><h3>Bitcoin</h3><img src="img/apps/qr-bitcoin.svg" alt="QR Code da carteira Bitcoin" width="200" height="200" loading="lazy"><code>bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz</code><button type="button" class="copiar" data-copia="bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz">Copiar endereço</button></section>
     <section><h3>Pix</h3><img src="img/apps/qr-pix.svg" alt="QR Code do Pix" width="200" height="200" loading="lazy"><code>c23396a1-9c0e-4795-919e-d48e528074f2</code><button type="button" class="copiar" data-copia="00020126580014br.gov.bcb.pix0136c23396a1-9c0e-4795-919e-d48e528074f25204000053039865802BR5914JAMES OLIVEIRA6008GUANHAES62070503***6304DFD9">Copiar código Pix</button></section>
   </div>
+</dialog>
+<dialog id="sobre" class="pequena" aria-labelledby="t-sobre">
+  <header><h2 id="t-sobre">Sobre mim</h2><button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <div class="sobre">
+    <img src="img/eu.webp" alt="James Oliveira" width="220" height="220" loading="lazy">
+    <div>
+      <p class="nome">James Oliveira</p>
+      <p class="cargo">Suporte técnico, processos administrativos e projetos digitais. Guanhães, Minas Gerais.</p>
+      <p>Trabalho com informática desde 2011. Já atendi em lan house, assistência técnica, cartório e hospital, sempre entre o computador e as pessoas que precisam dele funcionando.</p>
+      <p>Hoje sou Assistente Administrativo na MGS, a serviço do Instituto Estadual de Florestas (IEF/MG), onde cuido de processos no SEI, prazos, documentos e atendimento ao público.</p>
+      <p>Por conta própria, mantenho a James Tech e crio aplicativos, do primeiro rascunho à publicação.</p>
+    </div>
+  </div>
+  <ul class="contatos">
+    <li><a href="curriculo" data-janela="visor" data-titulo="Currículo">Currículo</a></li>
+    <li><a href="mailto:contatoojames@gmail.com">contatoojames@gmail.com</a></li>
+    <li><a href="https://linkedin.com/in/jamesoliveiramg" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/jamesismos" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</dialog>
+<dialog id="visor" aria-labelledby="t-visor">
+  <header><h2 id="t-visor"></h2><button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <iframe title="Currículo de James Oliveira" hidden></iframe>
+  <img alt="" width="800" height="800" hidden>
 </dialog>
 <script src="js/apps.js"></script>
 </body>

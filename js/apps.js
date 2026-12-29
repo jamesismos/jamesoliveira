@@ -16,15 +16,30 @@ function abrir(app) {
   history.replaceState(null, '', `#${app.id}`);
 }
 
-apps.forEach((app) =>
-  app.addEventListener('click', (e) => {
+// Currículo e certificados abrem aqui dentro, sem sair do menu.
+function mostrar(link) {
+  const visor = $('visor');
+  const [quadro, imagem] = [visor.querySelector('iframe'), visor.querySelector('img')];
+  const foto = /\.png$/.test(link.href);
+  $('t-visor').textContent = link.dataset.titulo;
+  quadro.hidden = foto;
+  imagem.hidden = !foto;
+  if (foto) {
+    imagem.src = link.href;
+    imagem.alt = `Certificado: ${link.dataset.titulo}`;
+  } else if (!quadro.src) quadro.src = link.href;
+  return foto ? 'documentos' : 'curriculo';
+}
+
+document.querySelectorAll('.app, [data-janela]').forEach((link) =>
+  link.addEventListener('click', (e) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey || !janela.showModal) return;
     e.preventDefault();
-    const outra = app.dataset.janela && $(app.dataset.janela);
-    if (outra) {
-      outra.showModal();
-      history.replaceState(null, '', `#${outra.id}`);
-    } else abrir(app);
+    const outra = link.dataset.janela && $(link.dataset.janela);
+    if (!outra) return abrir(link);
+    const endereco = outra.id === 'visor' ? mostrar(link) : outra.id;
+    outra.showModal();
+    history.replaceState(null, '', `#${endereco}`);
   }),
 );
 document.querySelectorAll('dialog').forEach((d) => {
@@ -68,5 +83,8 @@ hora();
 setInterval(hora, 10000);
 
 const nome = location.hash.slice(1);
-const pedido = nome && ($(`abre-${nome}`) || $(nome));
-if (pedido && pedido.classList.contains('app')) pedido.click();
+const pedido =
+  nome === 'sobre' || nome === 'curriculo'
+    ? document.querySelector(nome === 'sobre' ? '[data-janela="sobre"]' : '[data-titulo="Currículo"]')
+    : nome && ($(`abre-${nome}`) || $(nome));
+if (pedido && pedido.matches('.app, [data-janela]')) pedido.click();
