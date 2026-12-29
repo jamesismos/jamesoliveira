@@ -126,3 +126,6 @@ footer { border-top: 1px solid var(--linha); padding: 1.5rem 0; color: var(--sua
   .projects-grid, .contact-list, .skills-container { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.james { display: block; width: auto; height: 1.9rem; fill: none; stroke: currentColor; stroke-width: 15; }
+.james circle { fill: #f0562b; stroke: none; }

@@ -9,9 +9,10 @@ function abrir(app) {
   $('titulo').textContent = nome;
   $('tela').src = `img/apps/${app.id}-tela.webp`;
   $('tela').alt = `Tela do ${nome}`;
-  $('desc').textContent = app.dataset.desc;
+  $('desc').textContent = app.dataset.sinopse || app.dataset.desc;
   $('tec').textContent = app.dataset.tec;
   $('abrir').href = app.href;
+  $('abrir').textContent = app.dataset.botao || 'Abrir o app';
   if (!janela.open) janela.showModal();
   history.replaceState(null, '', `#${app.id}`);
 }
@@ -65,7 +66,7 @@ $('busca').addEventListener('input', (e) => {
   document.body.classList.toggle('filtrando', q !== '');
   let achou = 0;
   apps.forEach((app) => {
-    const ok = simples(`${app.textContent} ${app.dataset.desc}`).includes(q);
+    const ok = simples(`${app.textContent} ${app.dataset.desc} ${app.dataset.sinopse || ''}`).includes(q);
     app.parentElement.hidden = !ok;
     achou += ok;
   });
