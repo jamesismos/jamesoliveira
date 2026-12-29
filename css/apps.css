@@ -49,6 +49,9 @@ dialog .fechar { display: grid; place-items: center; width: 2.8rem; height: 2.8r
 dialog > img { display: block; width: 100%; height: auto; max-height: 62dvh; object-fit: cover; object-position: top; background: var(--fundo); }
 .info { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.2rem 1.3rem 1.3rem; }
 #desc { font-size: 1.1rem; max-width: 62ch; text-wrap: pretty; }
+#onde { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.8rem 0 0; padding: 0; list-style: none; }
+#onde li { padding: 0.2rem 0.75rem; border: 1px solid currentColor; border-radius: 99px; font-size: 1rem; }
+#aviso { margin-top: 0.7rem; font-weight: 600; }
 #tec { margin-top: 0.3rem; color: var(--suave); font-size: 0.95rem; }
 #abrir { flex: none; padding: 0.8rem 1.6rem; border-radius: 99px; background: #ffffff; color: var(--fundo); font-weight: 700; }
 

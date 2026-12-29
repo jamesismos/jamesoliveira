@@ -11,6 +11,11 @@ function abrir(app) {
   $('tela').alt = `Tela do ${nome}`;
   $('desc').textContent = app.dataset.sinopse || app.dataset.desc;
   $('tec').textContent = app.dataset.tec;
+  $('onde').replaceChildren(
+    ...app.dataset.onde.split(', ').map((x) => Object.assign(document.createElement('li'), { textContent: x })),
+  );
+  $('aviso').textContent = app.dataset.aviso || '';
+  $('aviso').hidden = !app.dataset.aviso;
   $('abrir').href = app.href;
   $('abrir').textContent = app.dataset.botao || 'Abrir o app';
   if (!janela.open) janela.showModal();
@@ -66,7 +71,7 @@ $('busca').addEventListener('input', (e) => {
   document.body.classList.toggle('filtrando', q !== '');
   let achou = 0;
   apps.forEach((app) => {
-    const ok = simples(`${app.textContent} ${app.dataset.desc} ${app.dataset.sinopse || ''}`).includes(q);
+    const ok = simples(`${app.textContent} ${app.dataset.desc} ${app.dataset.sinopse || ''} ${app.dataset.onde || ''}`).includes(q);
     app.parentElement.hidden = !ok;
     achou += ok;
   });
