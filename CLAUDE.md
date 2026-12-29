@@ -61,3 +61,5 @@ jamesoliveira
 - Trocou o logo de um app? Atualize `img/apps/<app>.webp`, `<app>-tela.webp` e `og.png` na mesma tarefa.
 - LiftTrove, MendAtlas, LessonTrail, RitualGrid e NearDeck entraram em 29/12/2026, a pedido do James, em `apps.html`, `index.html` e `curriculo.html`. App novo entra nos três.
 - Cada app diz onde funciona: `data-onde` em `apps.html` e `<p class="onde">` em `index.html`. Não abre no celular? Use também `data-aviso`. Confira no app antes de escrever.
+- Comandos: `npm test` (todo app novo precisa de `data-pasta`, ícone e tela).
+- `/apps` abre em pastas com nome em português (aprovado pelo James em 29/12/2026); os apps mantêm o nome original. "Todos os apps" mostra a grade completa e a busca procura em todos.

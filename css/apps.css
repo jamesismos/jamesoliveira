@@ -35,6 +35,21 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 .app:hover img, .app:focus-visible img { transform: scale(1.05); }
 .app:active img { transform: scale(0.96); }
 
+.modo { display: flex; gap: 0.25rem; margin-top: 0.9rem; padding: 0.25rem; background: var(--vidro); border: 1px solid var(--vidro-linha); border-radius: 99px; }
+.modo[hidden], .grade [hidden] { display: none; }
+.modo button { min-height: 2.75rem; padding: 0 1.2rem; border: 0; border-radius: 99px; background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.modo button:hover { background: rgb(255 255 255 / 0.12); }
+.modo button[aria-pressed="true"] { background: #ffffff; color: var(--fundo); }
+
+/* Pastas: capa translúcida com os ícones de dentro */
+.em-pastas .grade { grid-template-columns: repeat(5, 1fr); max-width: 66rem; }
+.pasta { width: 100%; border: 0; background: none; color: inherit; font-family: inherit; cursor: pointer; }
+.capa { --lado: clamp(6rem, 8.6vw, 8rem); width: var(--lado); height: var(--lado); display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: calc(var(--lado) * 0.08); padding: calc(var(--lado) * 0.13); background: rgb(255 255 255 / 0.2); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.28); border-radius: 23%; transition: transform 0.16s; }
+.app .capa img { width: 100%; }
+.app:hover .capa img, .app:focus-visible .capa img { transform: none; }
+.pasta:hover .capa, .pasta:focus-visible .capa { transform: scale(1.05); }
+.dentro { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; padding: 0.4rem 1rem 1.6rem; }
+
 .dock { position: sticky; bottom: max(1rem, env(safe-area-inset-bottom)); align-self: center; margin-bottom: 1rem; display: flex; gap: 0.3rem; padding: 0.4rem; background: var(--vidro); border: 1px solid var(--vidro-linha); border-radius: 1.4rem; max-width: calc(100vw - 1.5rem); }
 .dock a { display: flex; align-items: center; gap: 0.6rem; min-height: 2.9rem; padding: 0 1rem; border-radius: 1.1rem; font-weight: 600; font-size: 0.95rem; }
 .dock a:hover { background: rgb(255 255 255 / 0.16); }
@@ -86,14 +101,16 @@ dialog:focus, dialog:focus-visible { outline: none; }
 #visor img { display: block; width: min(32rem, 88%, 74vh); height: auto; margin: 0.3rem auto 1.5rem; border-radius: 50%; }
 #visor [hidden] { display: none; }
 
-@media (max-width: 1000px) { .grade { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 1000px) { .grade, .em-pastas .grade { grid-template-columns: repeat(4, 1fr); } }
 @media (max-aspect-ratio: 1) { body::before { background-position-x: 94%; } }
 @media (max-width: 760px) {
   .barra { padding: 0 0.5rem; font-size: 0.88rem; }
   main { padding: 1rem 0.75rem 1.5rem; }
-  .grade { grid-template-columns: repeat(3, 1fr); gap: 0.6rem 0.2rem; margin: 0; padding: 1.2rem 0; }
+  .grade, .em-pastas .grade { grid-template-columns: repeat(3, 1fr); gap: 0.6rem 0.2rem; margin: 0; padding: 1.2rem 0; }
   .app { font-size: 0.95rem; padding: 0.8rem 0.2rem; gap: 0.6rem; }
   .app img { width: min(24vw, 7rem); }
+  .capa { --lado: min(24vw, 7rem); }
+  .dentro { padding: 0 0.5rem 1.2rem; }
   .dock { background: rgb(24 21 33 / 0.8); }
   .dock a { padding: 0 0.95rem; }
   .dock a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
