@@ -20,3 +20,13 @@ test('todo app tem uma pasta que existe, ícone, tela e onde funciona', () => {
 test('nenhuma pasta fica vazia', () => {
   for (const nome of ordem) assert.ok(apps.some((m) => pastaDe(m) === nome), nome);
 });
+
+test('projetos do currículo têm ícone e o mesmo link da página de apps', () => {
+  const cv = readFileSync('curriculo.html', 'utf8');
+  const projetos = [...cv.matchAll(/projeto"><img src="img\/apps\/(\w+)\.webp"[^>]*><span><strong><a href="([^"]+)"/g)];
+  assert.equal(projetos.length, 7);
+  for (const [, id, link] of projetos) {
+    assert.ok(existsSync(`img/apps/${id}.webp`), id);
+    assert.ok(html.includes(`id="${id}"`) && html.includes(`href="${link}"`), `${id}: ${link}`);
+  }
+});
